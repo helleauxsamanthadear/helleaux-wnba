@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "updated": "2026-12-11T04:26:39Z",
+ "updated": "2026-12-11T22:12:40Z",
  "preview": false,
  "source": "ESPN",
  "regular": {
@@ -7235,7 +7235,7 @@
    {
     "name": "Sug Sutton",
     "team": "DAL",
-    "pos": "G",
+    "pos": "NA",
     "g": 25,
     "pg": {
      "mp": 10.28,
@@ -8243,7 +8243,7 @@
    {
     "name": "Emese Hof",
     "team": "MIN",
-    "pos": "C",
+    "pos": "NA",
     "g": 3,
     "pg": {
      "mp": 7.0,
@@ -9713,7 +9713,7 @@
    {
     "name": "Aubrey Griffin",
     "team": "NYL",
-    "pos": "F",
+    "pos": "NA",
     "g": 4,
     "pg": {
      "mp": 2.0,
